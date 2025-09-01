@@ -1,0 +1,12 @@
+set name=pkg.fmri value=anveshak-agent@<VERSION>,5.11-0
+set name=pkg.summary value="Anveshak agent"
+set name=pkg.description value="Anveshak agent monitoring utility"
+set name=info.maintainer value="Anveshak Inc. <www.c3ihub.com>"
+set name=info.source-url value=https://github.com/anveshak/anveshak/archive/<TAG>.tar.gz
+<transform dir path=var$ -> drop>
+<transform dir path=lib$ -> drop>
+<transform dir path=lib/svc$ -> drop>
+<transform dir path=lib/svc/manifest$ -> drop>
+<transform dir path=lib/svc/manifest/site$ -> drop>
+<transform file path=lib/svc/manifest/.*\.xml$ -> \
+    default restart_fmri svc:/system/manifest-import:default>

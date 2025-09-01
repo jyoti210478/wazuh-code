@@ -1,0 +1,26 @@
+Source: anveshak-agent
+Section: admin
+Priority: extra
+Maintainer: Anveshak, Inc <www.c3ihub.com>
+Build-Depends: debhelper (>= 7.0.50~), make, gcc, linux-libc-dev, gawk, libaudit-dev, selinux-basics
+Standards-Version: 3.8.4
+Homepage: https://www.anveshak.com
+
+Package: anveshak-agent
+Architecture: any
+Depends: ${shlibs:Depends}, libc6 (>= 2.7), lsb-release, debconf, adduser
+Conflicts: ossec-hids-agent, anveshak-manager, ossec-hids, anveshak-api
+Breaks: ossec-hids-agent, anveshak-manager, ossec-hids
+Description: Anveshak agent
+ Anveshak helps you to gain security visibility into your infrastructure by
+ monitoring hosts at an operating system and application level. It provides
+ the following capabilities: log analysis, file integrity monitoring,
+ intrusions detection and policy and compliance monitoring.
+
+Package: anveshak-agent-dbg
+Section: debug
+Priority: optional
+Architecture: any
+Depends: anveshak-agent
+Description: Debug symbols for anveshak-agent.
+  This package contains debug symbols for debugging anveshak-agent.

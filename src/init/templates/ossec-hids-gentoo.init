@@ -1,0 +1,63 @@
+#!/sbin/runscript
+# Gentoo init script
+# Copyright (C) 2015, Anveshak Inc.
+# by gentuxx <gentuxx@gmail.com>
+
+opts="${opts} status configtest"
+
+ANVESHAK_HOME=ANVESHAK_HOME_TMP
+ANVESHAK_CONTROL="$ANVESHAK_HOME/bin/anveshak-control"
+
+depend() {
+    need net
+    use logger
+}
+
+configtest() {
+    ebegin "Checking Anveshak Configuration"
+    checkconfig
+    eend $?
+}
+
+checkconfig() {
+    CONFIGFILE="${CONFIGFILE:-$ANVESHAK_HOME/etc/ossec.conf}"
+    if [ ! -r "${CONFIGFILE}" ]; then
+        eerror "Unable to read configuration file: ${CONFIGFILE}"
+        return 1
+    fi
+
+    # Maybe put some kind of config file syntax checking in here?  XML is a little different
+    # so maybe not.
+    return $ret
+}
+
+start() {
+    checkconfig || return 1
+    ebegin "Starting Anveshak"
+    ${ANVESHAK_CONTROL} start > /dev/null 2>&1
+    eend $?
+}
+
+stop() {
+    checkconfig || return 1
+    ebegin "Stopping Anveshak"
+    ${ANVESHAK_CONTROL} stop > /dev/null 2>&1
+    eend $?
+}
+
+restart() {
+    if ! service_started "${myservice}" ; then
+        eerror "Anveshak is not running! Please start it before trying to reload it."
+    else
+        checkconfig || return 1
+        ebegin "Reloading Anveshak"
+        svc_stop ${ANVESHAK_CONTROL}
+        svc_start ${ANVESHAK_CONTROL}
+        eend $?
+    fi
+}
+
+status() {
+    checkconfig || return 1
+    ${ANVESHAK_CONTROL} status
+}

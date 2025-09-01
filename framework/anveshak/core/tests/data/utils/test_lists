@@ -1,0 +1,5 @@
+test-anveshak-w:write
+test-anveshak-r:read
+test-anveshak-a:attribute
+test-anveshak-x:execute
+test-anveshak-c:command

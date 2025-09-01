@@ -1,0 +1,48 @@
+** Anveshak Windows Agent **
+** Copyright (C) 2015, Anveshak Inc. **
+
+
+Thanks for installing the 'Anveshak Windows Agent'. Before you continue,
+make sure that you have an instance of the Anveshak manager running and configured
+to accept this system as an agent.
+
+For more information on how to install the server version of Anveshak, look at:
+https://documentation.c3ihub.hids.com
+
+
+
+** Table of contents **
+
+1- How to obtain more information
+2- What this agent does
+3- Questions/Support
+
+
+
+** Responses **
+
+1- How to obtain more information
+
+You can obtain more information about ANVESHAK on the following links:
+https://documentation.c3ihub.hids.com
+
+
+2- What this agent does
+
+The Windows agent does the following tasks:
+
+-Monitors the Windows event log in real time.
+-Monitors IIS logs (Web, FTP, SMTP) and any other logs present on your
+ system (including Symantec Anti-Virus, MySQL, Apache, etc) in real time.
+-Periodically checks the Windows Registry for changes.
+-Periodically, or in real-time, checks your Windows folders for changes.
+-Periodically does policy verifications to make sure your system is
+ configured properly.
+
+
+3- Questions/Support
+
+Visit the following link for information on how to get help or
+support for ANVESHAK:
+
+https://anveshak.com/

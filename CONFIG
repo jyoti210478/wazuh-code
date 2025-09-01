@@ -1,0 +1,22 @@
+ANVESHAK
+Copyright (C) 2015, Anveshak Inc.
+
+Based on OSSEC
+Copyright (C) 2014 Trend Micro Inc.
+
+
+= Information about Anveshak =
+
+Visit https://www.anveshak.com
+
+
+= Recommended Installation =
+
+See INSTALL
+
+
+== Configuring Anveshak ==
+
+Just follow the steps from the install.sh script.
+More information at
+https://documentation.c3ihub.hids.com

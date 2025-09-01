@@ -1,0 +1,26 @@
+:modulename: anveshak
+:has-dashboards: false
+
+== Anveshak module
+
+This module prepares Elasticsearch for ingesting Anveshak alerts and, optionally, Anveshak archives.
+
+include::../include/what-happens.asciidoc[]
+
+[float]
+=== Compatibility
+
+Compatible with Anveshak 3.x and Elastic stack 7.x. The module was tested with Anveshak 3.9 and Elastic stack 7.2. 
+
+include::../include/running-modules.asciidoc[]
+
+[float]
+==== `{fileset}` log fileset settings
+
+include::../include/var-paths.asciidoc[]
+
+:has-dashboards!:
+
+:fileset_ex!:
+
+:modulename!:

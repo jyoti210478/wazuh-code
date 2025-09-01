@@ -1,0 +1,22 @@
+ANVESHAK
+Copyright (C) 2015, Anveshak Inc.
+
+Based on OSSEC
+Copyright (C) 2014 Trend Micro Inc.
+
+
+** Reporting bugs **
+
+Bugs should be sent to the Anveshak mailling list
+(https://groups.google.com/forum/#!forum/anveshak). Please, make sure to include
+the following information:
+
+-Output of "ANVESHAK_HOME/bin/anveshak-control info"
+-Content of ANVESHAK_HOME/etc/ossec.conf
+-Content of ANVESHAK_HOME/logs/ossec.log
+-Operating system name/version (uname -a if Unix)
+-Any other relevant information.
+
+
+If you prefer to contact us privately or want to report a
+security issue, send an e-mail to Anveshak (www.c3ihub.com).

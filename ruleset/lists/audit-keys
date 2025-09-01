@@ -1,0 +1,5 @@
+audit-anveshak-w:write
+audit-anveshak-r:read
+audit-anveshak-a:attribute
+audit-anveshak-x:execute
+audit-anveshak-c:command

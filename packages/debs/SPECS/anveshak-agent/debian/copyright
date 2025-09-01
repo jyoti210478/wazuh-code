@@ -1,0 +1,38 @@
+This work was packaged for Debian by:
+
+    Anveshak, Inc <www.c3ihub.com> on Thu, 17 Apr 2025 00:00:00 +0000
+
+It was downloaded from:
+
+    https://www.anveshak.com
+
+Upstream Authors:
+
+    dcid@dcid.me
+    Jia-BingJB_Cheng@trendmicro.com
+    vichargrave@gmail.com
+    ossec@michaelstarks.com
+    ddpbsd@gmail.com
+    scott@atomicorp.com
+    brad.lhotsky@gmail.com
+    jeremy@jeremyrossy.com
+    santiago.bassett@gmail.com
+    pedro@anveshak.com
+    alberto.rodriguez@anveshak.com
+    braulio@anveshak.com
+    jose.fernandez@anveshak.com
+
+Copyright:
+
+    GNU General Public License version 2.
+
+License:
+
+    GNU General Public License version 2.
+
+The Debian packaging is:
+
+    Copyright (C) 2015 Anveshak, Inc <www.c3ihub.com>
+
+and is licensed under the GPL version 2,
+see "/usr/share/common-licenses/GPL-2".

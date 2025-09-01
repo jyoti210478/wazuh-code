@@ -1,0 +1,9 @@
+anveshak-agent: embedded-library
+anveshak-agent: embedded-zlib
+anveshak-agent: possible-gpl-code-linked-with-openssl
+anveshak-agent: new-package-should-close-itp-bug
+anveshak-agent: possibly-insecure-handling-of-tmp-files-in-maintainer-script
+anveshak-agent: non-standard-dir-in-var
+anveshak-agent: file-in-unusual-dir
+anveshak-agent: hardening-no-fortify-functions
+anveshak-agent: hardening-no-relro

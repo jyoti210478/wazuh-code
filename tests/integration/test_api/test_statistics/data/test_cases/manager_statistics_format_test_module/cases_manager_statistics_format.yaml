@@ -1,0 +1,20 @@
+- name: REMOTED_ENDPOINT
+  description: remoted statistics endpoint
+  configuration_parameters:
+    ENDPOINT: anveshak-remoted
+  metadata:
+    endpoint: anveshak-remoted
+
+- name: ANALYSISD_ENDPOINT
+  description: analysisd statistics endpoint
+  configuration_parameters:
+    ENDPOINT: anveshak-analysisd
+  metadata:
+    endpoint: anveshak-analysisd
+
+- name: ANVESHAK_DB_ENDPOINT
+  description: anveshak-db statistics endpoint
+  configuration_parameters:
+    ENDPOINT: anveshak-db
+  metadata:
+    endpoint: anveshak-db

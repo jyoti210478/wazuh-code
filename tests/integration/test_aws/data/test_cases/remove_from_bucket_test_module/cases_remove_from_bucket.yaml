@@ -1,0 +1,155 @@
+- name: cloudtrail_remove_from_bucket
+  description: CloudTrail remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: cloudtrail
+    BUCKET_NAME: anveshak-cloudtrail-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: cloudtrail
+    bucket_name: anveshak-cloudtrail-integration-tests
+
+- name: vpc_remove_from_bucket
+  description: VPC remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: vpcflow
+    BUCKET_NAME: anveshak-vpcflow-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    vpc_name: anveshak-vpc-integration-tests
+    bucket_type: vpcflow
+    bucket_name: anveshak-vpcflow-integration-tests
+
+- name: config_remove_from_bucket
+  description: Config remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: config
+    BUCKET_NAME: anveshak-config-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: config
+    bucket_name: anveshak-config-integration-tests
+
+- name: alb_remove_from_bucket
+  description: ALB remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: alb
+    BUCKET_NAME: anveshak-alb-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: alb
+    bucket_name: anveshak-alb-integration-tests
+
+- name: clb_remove_from_bucket
+  description: CLB remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: clb
+    BUCKET_NAME: anveshak-clb-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: clb
+    bucket_name: anveshak-clb-integration-tests
+
+- name: nlb_remove_from_bucket
+  description: NLB remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: nlb
+    BUCKET_NAME: anveshak-nlb-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: nlb
+    bucket_name: anveshak-nlb-integration-tests
+
+- name: kms_remove_from_bucket
+  description: KMS remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: custom
+    BUCKET_NAME: anveshak-kms-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: custom
+    bucket_name: anveshak-kms-integration-tests
+
+- name: macie_remove_from_bucket
+  description: Macie remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: custom
+    BUCKET_NAME: anveshak-macie-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: custom
+    bucket_name: anveshak-macie-integration-tests
+
+- name: trusted_advisor_remove_from_bucket
+  description: Trusted Advisor remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: custom
+    BUCKET_NAME: anveshak-trusted-advisor-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: custom
+    bucket_name: anveshak-trusted-advisor-integration-tests
+
+- name: guardduty_remove_from_bucket
+  description: GuardDuty remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: guardduty
+    BUCKET_NAME: anveshak-guardduty-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: guardduty
+    bucket_name: anveshak-guardduty-integration-tests
+
+- name: native_guardduty_remove_from_bucket
+  description: Native GuardDuty remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: guardduty
+    BUCKET_NAME: anveshak-native-guardduty-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: guardduty
+    bucket_name: anveshak-native-guardduty-integration-tests
+
+- name: waf_remove_from_bucket
+  description: WAF remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: waf
+    BUCKET_NAME: anveshak-waf-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: waf
+    bucket_name: anveshak-waf-integration-tests
+
+- name: server_access_remove_from_bucket
+  description: Server Access remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: server_access
+    BUCKET_NAME: anveshak-server-access-integration-tests
+    PATH: ''
+  metadata:
+    resource_type: bucket
+    bucket_type: server_access
+    bucket_name: anveshak-server-access-integration-tests
+
+- name: cisco_umbrella_remove_from_bucket
+  description: CloudTrail remove from bucket configurations
+  configuration_parameters:
+    BUCKET_TYPE: cisco_umbrella
+    BUCKET_NAME: anveshak-umbrella-integration-tests
+    PATH: dnslogs
+  metadata:
+    resource_type: bucket
+    bucket_type: cisco_umbrella
+    bucket_name: anveshak-umbrella-integration-tests
+    path: dnslogs

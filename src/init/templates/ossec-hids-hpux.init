@@ -1,0 +1,37 @@
+#!/bin/sh
+#
+# name: anveshak
+# purpose: Init script for Anveshak
+# Copyright (C) 2015, Anveshak Inc. <www.c3ihub.com>
+#
+
+ANVESHAK_HOME=ANVESHAK_HOME_TMP
+ANVESHAK_CONTROL="$ANVESHAK_HOME/bin/anveshak-control"
+
+case "$1" in
+start)
+    if [ -f "$ANVESHAK_CONTROL" ]; then
+        echo "Starting Anveshak"
+        ${ANVESHAK_CONTROL} start
+    fi
+    ;;
+stop)
+    if [ -f "$ANVESHAK_CONTROL" ]; then
+        echo "Stopping Anveshak"
+        ${ANVESHAK_CONTROL} stop
+    fi
+    ;;
+status)
+    if [ -f "$ANVESHAK_CONTROL" ]; then
+        ${ANVESHAK_CONTROL} status
+    fi
+    ;;
+restart)
+    if [ -f "$ANVESHAK_CONTROL" ]; then
+        ${ANVESHAK_CONTROL} restart
+    fi
+    ;;
+*)
+    echo "Usage: $0 (start | stop | restart | status)"
+    exit 1
+esac

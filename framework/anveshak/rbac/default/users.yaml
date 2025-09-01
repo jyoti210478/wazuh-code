@@ -1,0 +1,12 @@
+# ANVESHAK SYSTEM FILE, PLEASE DO NOT MODIFY
+
+default_users:
+  anveshak:
+    description: Superuser of Anveshak.
+    password: anveshak
+    allow_run_as: True
+
+  anveshak-wui:
+    description: Superuser of Anveshak UI
+    password: anveshak-wui
+    allow_run_as: True

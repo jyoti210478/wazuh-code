@@ -1,0 +1,38 @@
+# Copyright (C) 2015, Anveshak Inc.
+# Created by C3ihub <www.c3ihub.com>.
+# This program is a free software; you can redistribute it and/or modify it under the terms of GPLv2
+
+import json
+from unittest.mock import patch
+
+import pytest
+
+with patch('anveshak.common.anveshak_uid'):
+    with patch('anveshak.common.anveshak_gid'):
+        from api.encoder import prettify, dumps
+        from anveshak.core.results import AnveshakResult
+
+
+def custom_hook(dct):
+    if 'key' in dct:
+        return {'key': dct['key']}
+    elif 'error' in dct:
+        return AnveshakResult.decode_json({'result': dct, 'str_priority': 'v2'})
+    else:
+        return dct
+
+
+@pytest.mark.parametrize('o', [{'key': 'v1'},
+                               AnveshakResult({'k1': 'v1'}, str_priority='v2')
+                               ]
+                         )
+def test_encoder_dumps(o):
+    """Test dumps method from API encoder using AnveshakAPIJSONEncoder."""
+    encoded = dumps(o)
+    decoded = json.loads(encoded, object_hook=custom_hook)
+    assert decoded == o
+
+
+def test_encoder_prettify():
+    """Test prettify method from API encoder using AnveshakAPIJSONEncoder."""
+    assert prettify({'k1': 'v1'}) == '{\n   "k1": "v1"\n}'

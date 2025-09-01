@@ -1,0 +1,12 @@
+NAME=Anveshak - Anveshak unifies historically separate functions into a single agent and platform architecture. Providing protection for public clouds, private clouds, and on-premise data centers.
+PKG="anveshak-agent"
+VERSION="4.11.1"
+ARCH="i386"
+CLASSES="none"
+CATEGORY="system"
+VENDOR="Anveshak, Inc <www.c3ihub.com>"
+PSTAMP="12Mar2025"
+EMAIL="www.c3ihub.com"
+ISTATES="S s 1 2 3"
+RSTATES="S s 1 2 3"
+BASEDIR="/var/ossec/"
